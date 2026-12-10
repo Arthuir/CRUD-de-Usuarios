@@ -1,7 +1,7 @@
 # CRUD de Usuários
 
 API RESTful em Go para gerenciar usuários, com armazenamento em memória.
-Projeto prático para iniciantes praticarem HTTP, métodos, status codes e JSON.
+Projeto prático para praticar em HTTP, métodos, status codes e JSON.
 
 ## Requisitos
 
